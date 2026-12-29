@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a399493-lean
 
 Standalone zero-import Lean `4.37.1` proof of exact recurrence bounds and three independent modular obstructions (mod 8, mod 9, mod 13) ruling out all pure Fibonacci runs of length `>= 12` in [OEIS A399493](https://oeis.org/A399493) ([google-deepmind/formal-conjectures#12850](https://github.com/google-deepmind/formal-conjectures/pull/12850)):
